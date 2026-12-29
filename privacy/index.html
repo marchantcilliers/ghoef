@@ -23,8 +23,10 @@
 <p>You can save your pool, tests and photos in a file to move them to another phone. On Android you can also send a product you added, with its photos, to someone. These go only where you send them. Anyone who gets a pool file can see what is in it.</p>
 <h2>The product library</h2>
 <p>The list of products comes from Ghoef's shared library, hosted by Apple's iCloud, on Android too. As with any website, Apple's servers can see your internet (IP) address when the app fetches the list. Your pool and tests are not sent.</p>
-<h2>Products you send in, on iPhone</h2>
-<p>If you choose to send in a product, its name, details and label photos go to the shared library. Apple links the entry to an anonymous iCloud user number. The developer checks each product. Once approved, its details and the photos of the front and back are visible to everyone, without your name. The developer may use an AI service to check the details and photos. Don't include people or personal details in these photos.</p>
+<h2>Products you send in</h2>
+<p>If you choose to send in a product, its name, details and label photos go to the shared library. The developer checks each product. Once approved, its details and the photos of the front and back are visible to everyone, without your name. The developer may use an AI service to check the details and photos. Don't include people or personal details in these photos.</p>
+<p>On iPhone, Apple links the entry to an anonymous iCloud user number.</p>
+<p>On Android, the product goes through Ghoef's own small server, run by Cloudflare, which passes it on to the shared library. The app also asks this server whether your product has been approved. Like any website, Cloudflare handles your internet address to make the connection. To stop abuse, the server counts how many products come from one address in a day. It keeps a scrambled code for this, not the address itself, and deletes it after two days.</p>
 <h2>Location, only if you ask</h2>
 <p>If you ask for the weather, Ghoef uses your rough location to estimate the water temperature. It is first rounded to about 5 km. Ghoef keeps that rounded place on your phone, so it can update the weather later. The phone's own map service (Apple's on iPhone, usually Google's on Android) gets the rounded place too, to find the name of the area. The developer does not receive your location.</p>
 <p><strong>On iPhone</strong> the weather comes from Apple Weather.</p>
@@ -44,6 +46,7 @@
 <ul>
 <li>Apple: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li>
 <li>Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+<li>Cloudflare: <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a></li>
 <li>MET Norway: <a href="https://api.met.no/doc/TermsOfService">https://api.met.no/doc/TermsOfService</a></li>
 </ul>
 <h2>Changes</h2>
